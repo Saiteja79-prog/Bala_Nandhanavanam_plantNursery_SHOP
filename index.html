@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRLE8WhiH541E9BY0ynfHHIzL0IowHqquiiQ&s">
+    <title>Nanadhanavanam Plant Nursary</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+            background-color:black;
+        }
+        #div1{
+            border: 10px solid;
+            color: antiquewhite;
+            text-align: center;
+            border: 10px solid ;
+            
+        }
+        #div2{
+            text-align: center;
+            padding: 35px;
+            flex-grow: 1;
+            display: flex;
+            gap: 30px;
+            
+            
+        }
+        #div2>a{
+            color: white;
+            text-decoration: none;
+        }
+        #div2>#last1{
+            padding-left: 850px;
+        }
+       
+        #header{
+            border: 20px solid;
+            
+        }
+        #header>#div3{
+            padding-bottom: 100px;
+        }
+        h1{
+            size-adjust: inherit;
+            text-align: center;
+        }
+        #parent{
+            display: flex;
+            
+            padding-left: 150px;
+            
+            gap: 100px;
+            text-align: center;
+           
+        }
+        #header{
+        border:8px solid;
+        position:sticky;
+        top:0;
+        background:black;
+        z-index:1000;
+        }
+        body{
+        background:black;
+        color:white;
+        }
+        #child1,#child2,#child3,#child4{
+            height: 250px;
+            width: 230px;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            
+        }
+        #child1{
+            
+            background-image:url(https://5.imimg.com/data5/SELLER/Default/2025/3/495825692/MO/YA/PK/1398057/rose-flowers-plant-1000x1000.png) ;
+            
+        }
+        #child2:hover{
+            background-image: url(https://plantparadise.in/cdn/shop/products/hibiscuspinkdesi4.jpg?v=1691200458&width=990);
+        }
+        p{
+            text-align: center;
+
+        }
+        #child2{
+            
+            background-image:url(https://www.saharanpurnursery.in/cdn/shop/files/1_22de627a-485d-4e10-a677-b12b46a24883_800x800.jpg?v=1718611145) ;
+            padding: 20px;
+        }
+        #child1:hover{
+            background-image: url(https://m.media-amazon.com/images/I/31-zPHNRdHL.jpg);
+        }
+        #child3{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/rn-image_picker_lib_temp_5ddaf1d2-ad88-452a-a84e-c86cee6a1bf8.jpg?v=1756046069&width=990) ;
+            padding: 20px;
+        }
+        #child3:hover{
+            background-image: url(https://m.media-amazon.com/images/I/51iVixfaxAL.jpg);
+        }
+        #child4{
+            
+            background-image:url(https://old.pardhuherbals.com/wp-content/uploads/2022/10/kanakambaram-red.jpg) ;
+          
+        }
+        #child4:hover{
+            background-image: url(https://yoidentity.com/wp-content/uploads/2020/10/Yoidentity-Kanakambaram-Aboli-Plant-Firecracker-Flower-Plant.jpg);
+        }
+        #parent1,#parent2,#parent3,#parent4,#parent5,#parent6{
+            
+            display: flex;
+            
+            padding-left: 150px;
+            
+            gap: 100px;
+            text-align: center;
+           
+        }
+        #child5,#child6,#child7,#child8{
+            height: 250px;
+            width: 230px;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            
+        }
+        #child5{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/rn-image_picker_lib_temp_58fb0138-8843-425b-bfe7-48c79aa2d1b1.jpg?v=1756876297&width=990) ;
+            
+        }
+        
+        p{
+            text-align: center;
+
+        }
+        #child6{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/rn-image_picker_lib_temp_c1d282a8-60a0-441e-8bc8-5b4f787b3f53.jpg?v=1755241365&width=990) ;
+            padding: 20px;
+        }
+      
+        #child7{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/3_20220415_110614_0002.jpg?v=1734688796&width=713) ;
+            
+        }
+       
+        #child8{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/rn-image_picker_lib_temp_270ccbce-9ae8-4aaf-872f-ca9f8339b8ef.jpg?v=1756877909&width=713) ;
+          
+        }
+
+        #child9,#child10,#child11,#child12{
+            height: 250px;
+            width: 230px;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            
+        }
+        #child9{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/rn-image_picker_lib_temp_a9abdc48-2b44-4628-80da-a875eaf481f3.jpg?v=1755241285&width=713) ;
+            
+        }
+        
+        p{
+            text-align: center;
+
+        }
+        #child10{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/rn-image_picker_lib_temp_7999a604-ec58-405d-956d-1625888b8612.jpg?v=1739460541&width=713) ;
+            
+        }
+      
+        #child11{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/20250208_202612_0008_1.jpg?v=1739167377&width=713) ;
+            
+        }
+
+       
+        #child12{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/rn-image_picker_lib_temp_5b0d2e89-6008-4961-8cc5-8ec3ec3ca1e3.jpg?v=1735729970&width=713) ;
+          
+        }
+        
+        #child13,#child14,#child15,#child16{
+            height: 250px;
+            width: 230px;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            
+        }
+        #child13{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/20220417_223642_0000.jpg?v=1740656008&width=713) ;
+            
+        }
+        
+        p{
+            text-align: center;
+
+        }
+        #child14{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/DSC_1896.jpg?v=1734501863&width=713) ;
+            
+        }
+      
+        #child15{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/DSC_1923.jpg?v=1740656664&width=713) ;
+            
+        }
+       
+        #child16{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/20_20211125_222147_0005.png?v=1740656335&width=713) ;
+          
+        }
+         #child17,#child18,#child19,#child20{
+            height: 250px;
+            width: 230px;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            
+        }
+        #child17{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/17_20211125_222147_0002.png?v=1740656250&width=713) ;
+            
+        }
+        
+        p{
+            text-align: center;
+
+        }
+        #child18{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/20211122_192402_0000.png?v=1740655668&width=713) ;
+            
+        }
+      
+        #child19{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/20211123_090726_0000.png?v=1740657709&width=713) ;
+            
+        }
+       
+        #child20{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/20220417_092826_0003.jpg?v=1740655344&width=713) ;
+          
+        }
+       #child21,#child22,#child23,#child24{
+            height: 250px;
+            width: 230px;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            
+        }
+        #child21{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/20220417_201015_0001.jpg?v=1740655245&width=713) ;
+            
+        }
+        
+        p{
+            text-align: center;
+
+        }
+        #child22{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/20211122_224142_0002.png?v=1740657132&width=713) ;
+            
+        }
+      
+        #child23{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/20211123_192354_0001.png?v=1740657174&width=713) ;
+            
+        }
+       
+        #child24{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/Aglaonema.png?v=1735286255&width=713) ;
+          
+        }
+        #child25,#child26,#child27,#child28{
+            height: 250px;
+            width: 230px;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            
+        }
+        #child25{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/IMG-1237.jpg?v=1735287525&width=713) ;
+            
+        }
+        
+        p{
+            text-align: center;
+
+        }
+        #child26{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/rn-image_picker_lib_temp_bba1cb11-e6b7-46c0-ab4d-7c1f765f3538.jpg?v=1740656565&width=713) ;
+            
+        }
+      
+        #child27{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/rn-image_picker_lib_temp_f4913e23-487b-42e1-a309-c2ff54a5c12f.jpg?v=1744283947&width=713) ;
+            
+        }
+       
+        #child28{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/rn-image_picker_lib_temp_3baf23ae-cd34-4cd5-8b93-23f0524ebcff.jpg?v=1744284794&width=713) ;
+          
+        }
+       #parent7,#parent8,#parent9{
+            
+            display: flex;
+            
+            padding-left: 150px;
+            
+            gap: 100px;
+            text-align: center;
+           
+        }
+        #child29,#child30,#child31,#child32{
+            height: 250px;
+            width: 230px;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            
+        }
+        #child29{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/20250105-193217_0015.jpg?v=1736096081&width=713) ;
+            
+        }
+        
+        p{
+            text-align: center;
+
+        }
+        #child30{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/20250105-193217_0021.jpg?v=1736313006&width=713) ;
+            padding: 20px;
+        }
+      
+        #child31{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/20250105-193216_0002.jpg?v=1736312982&width=713) ;
+            
+        }
+       
+        #child32{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/20250216-114320_0010.jpg?v=1739687498&width=713) ;
+          
+        }
+        #child33,#child34,#child35,#child36{
+            height: 250px;
+            width: 230px;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            
+        }
+        #child33{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/12-20250225_223909_0011.jpg?v=1740578357&width=713) ;
+            
+        }
+        
+        p{
+            text-align: center;
+
+        }
+        #child34{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/rn-image_picker_lib_temp_44ab1aed-6125-4579-bca3-46a52db15ee9.jpg?v=1740578511&width=713) ;
+            padding: 20px;
+        }
+      
+        #child35{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/rn-image_picker_lib_temp_edbaf1ee-0f2d-4102-81ae-8cd9641b8a2d.jpg?v=1740579596&width=713) ;
+            
+        }
+       
+        #child36{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/rn-image_picker_lib_temp_9716be69-bbeb-4e4c-8b21-708534e5a459.jpg?v=1740580667&width=713) ;
+          
+        }
+         #child37,#child38,#child39,#child40{
+            height: 250px;
+            width: 230px;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            
+        }
+        #child37{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/images--_2024-12-18T073649.208.jpg?v=1740658135&width=990) ;
+            
+        }
+        
+        
+        #child38{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/images--_2024-12-18T080145.178.jpg?v=1734490460&width=713) ;
+            padding: 20px;
+        }
+      
+        #child39{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/images--_2025-02-27T175526.714.jpg?v=1740659312&width=990) ;
+            
+        }
+       
+        #child40{
+            
+            background-image:url(https://greenevolve.online/cdn/shop/files/images--_2024-12-17T182737.343.jpg?v=1740658861&width=713) ;
+          
+        }
+         #view{
+        display:block;
+        margin:40px auto;
+        padding:20px 40px;
+        background:green;
+        border:none;
+        color:white;
+        font-size:18px;
+        border-radius:8px;
+        cursor:pointer;
+        }
+
+        #view:hover{
+        box-shadow:0 0 10px red;
+        background:rgb(88,172,195);
+        }
+        #footer{
+        background:#232f3e;
+        color:white;
+        margin-top:40px;
+        font-family:Arial, sans-serif;
+    }
+
+        .footer-container{
+            display:flex;
+            justify-content:space-around;
+            flex-wrap:wrap;
+            padding:40px 20px;
+        }
+
+        .footer-box{
+            width:220px;
+            margin:10px;
+        }
+
+        .footer-box h3{
+            margin-bottom:15px;
+           
+            font-size:18px;
+            border-bottom:2px solid #ff9900;
+            display:inline-block;
+            padding-bottom:5px;
+        }
+
+        .footer-box a{
+            display:block;
+            color:#ddd;
+            text-decoration:none;
+            margin:8px 0;
+            font-size:14px;
+            transition:0.3s;
+        }
+
+        .footer-box a:hover{
+            color:#53cd40;
+            padding-left:5px;
+        }
+
+        .footer-box p{
+            font-size:14px;
+            color:#ccc;
+        }
+
+        .footer-bottom{
+            text-align:center;
+            background:#131a22;
+            padding:15px;
+            font-size:14px;
+        }
+        .footer-box:first-child{
+            text-align:center;
+        }
+        #whatsapp{
+            position:fixed;
+            bottom:20px;
+            right:20px;
+            z-index:100;
+        }
+
+        #whatsapp img{
+            border-radius:50%;
+            box-shadow:0 0 10px rgba(0,0,0,0.3);
+            transition:0.6s;
+        }
+
+        #whatsapp img:hover{
+            transform:scale(1.1);
+        }
+        #parent,#parent1,#parent2,#parent3,#parent4,
+        #parent5,#parent6,#parent7,#parent8,#parent9{
+        display:flex;
+        padding-left:150px;
+        gap:100px;
+        text-align:center;
+        }
+
+        #child1,#child2,#child3,#child4,
+        #child5,#child6,#child7,#child8,
+        #child9,#child10,#child11,#child12,
+        #child13,#child14,#child15,#child16,
+        #child17,#child18,#child19,#child20,
+        #child21,#child22,#child23,#child24,
+        #child25,#child26,#child27,#child28,
+        #child29,#child30,#child31,#child32,
+        #child33,#child34,#child35,#child36,
+        #child37,#child38,#child39,#child40{
+
+        height:250px;
+        width:230px;
+        background-repeat:no-repeat;
+        background-size:cover;
+        background-position:center;
+        cursor:pointer;
+        border-radius:10%;
+        }
+
+        #parent div,
+        #parent1 div,
+        #parent2 div,
+        #parent3 div,
+        #parent4 div,
+        #parent5 div,
+        #parent6 div,
+        #parent7 div,
+        #parent8 div,
+        #parent9 div{
+        transition:0.9s;
+        }
+
+        #parent div:hover,
+        #parent1 div:hover,
+        #parent2 div:hover,
+        #parent3 div:hover,
+        #parent4 div:hover,
+        #parent5 div:hover,
+        #parent6 div:hover,
+        #parent7 div:hover,
+        #parent8 div:hover,
+        #parent9 div:hover{
+        transform:scale(1.05);
+        }
+
+    </style>
+</head>
+<body>
+    <div id="div1">
+        <h1 style="color: rgb(88, 195, 16);">Nandhanavanam Official Shop</h1>
+    </div>
+    <div id="header">
+    <div id="div2">
+        <a href="">HOME</a>
+        <a href="">PLANTS</a>
+        <a href="">INFORMATION</a>
+        <a href="">CONTACT</a>
+        <a href="" id="last1">SEARCH</a>
+        <a href="" >CART(0)</a>
+    </div>
+   
+    </div>
+    <div id="div3">
+        <img height="700" width="1513" src="./NurseryNN.jpeg" alt="">
+    </div>
+    <br><br><br>
+    
+    <h1 style="color: antiquewhite;">PLANTS</h1><br><br>
+    <P style="color: white;">OUTDOOR PLANTS</P> <br><br>
+    <div id="parent">
+            <div>
+            <div id="child1"></div>
+            <p style="color: white;">GULABI <br>
+                    $40.00</p>
+            </div>
+            <div>
+            <div id="child2"></div>
+            <p style="color: white;"> MANDHARAM <br>
+                $70.00</p>
+            </div>
+            <div>
+            <div id="child3"></div>
+            <p style="color: white;"> CHAMANTHI <br>
+                $60.00</p>
+            </div>
+            <div>
+            <div id="child4"></div>
+            <p style="color: white;"> KANAKAMBARAM <br>
+                $50.00</p>
+            </div>
+    </div>
+    <br>
+    <br>
+
+    <div id="parent1">
+            <div>
+            <div id="child5"></div>
+            <p style="color: white;">SANNAJAJI  <br>
+                    $40.00</p>
+            </div>
+            <div>
+            <div id="child6"></div>
+            <p style="color: white;"> PARIJAT PLANT <br>
+                $70.00</p>
+            </div>
+            <div>
+            <div id="child7"></div>
+            <p style="color: white;"> MARUVAM <br>
+                $60.00</p>
+            </div>
+            <div>
+            <div id="child8"></div>
+            <p style="color: white;"> GOVARDHAN FLOWER PLANT <br>
+                $50.00</p>
+            </div>
+    </div>
+    <br><br>
+    <div id="parent2">
+            <div>
+            <div id="child9"></div>
+            <p style="color: white;">JASMIN  <br>
+                    $40.00</p>
+            </div>
+            <div>
+            <div id="child10"></div>
+            <p style="color: white;"> BILVAN(MAREDU) <br>
+                $70.00</p>
+            </div>
+            <div>
+            <div id="child11"></div>
+            <p style="color: white;"> MONEY PLANT<br>
+                $60.00</p>
+            </div>
+            <div>
+            <div id="child12"></div>
+            <p style="color: white;"> ROSEMARY<br>
+                $50.00</p>
+            </div>
+    </div>
+    <br><br><br>
+    <p style="color: white;">INDOOR PLANTS</p>
+    <br><br>
+   <div id="parent3">
+            <div>
+            <div id="child13"></div>
+            <p style="color: white;">JADE PLANT  <br>
+                    $99.00</p>
+            </div>
+            <div>
+            <div id="child14"></div>
+            <p style="color: white;"> AGLAONEMA SNOW WHITE <br>
+                $250.00</p>
+            </div>
+            <div>
+            <div id="child15"></div>
+            <p style="color: white;"> AGLAONEMA RED LIPSTICK<br>
+                $199.00</p>
+            </div>
+            <div>
+            <div id="child16"></div>
+            <p style="color: white;"> CORDYLINE TERMINALIS RUBY<br>
+                $199.00</p>
+            </div>
+    </div>
+    <br><br>
+    <div id="parent4">
+            <div>
+            <div id="child17"></div>
+            <p style="color: white;">DRACAENA DORADO  <br>
+                    $249.00</p>
+            </div>
+            <div>
+            <div id="child18"></div>
+            <p style="color: white;"> FICUS BONSAI <br>
+                $449.00</p>
+            </div>
+            <div>
+            <div id="child19"></div>
+            <p style="color: white;"> PETRA CROTON<br>
+                $99.00</p>
+            </div>
+            <div>
+            <div id="child20"></div>
+            <p style="color: white;"> DIEFFENBACHIA NARROW LEAF<br>
+                $199.00</p>
+            </div>
+    </div>
+    <br><br>
+     <div id="parent5">
+            <div>
+            <div id="child21"></div>
+            <p style="color: white;">CHLOROPHYTUM  <br>
+                    $29.00</p>
+            </div>
+            <div>
+            <div id="child22"></div>
+            <p style="color: white;"> MONEY PLANT BUSSY <br>
+                $89.00</p>
+            </div>
+            <div>
+            <div id="child23"></div>
+            <p style="color: white;"> MONEY PLANT MARBLE<br>
+                $119.00</p>
+            </div>
+            <div>
+            <div id="child24"></div>
+            <p style="color: white;"> AGLAONEMA WHITE STEAM<br>
+                $299.00</p>
+            </div>
+    </div>
+    <br><br>
+    <div id="parent6">
+            <div>
+            <div id="child25"></div>
+            <p style="color: white;">ZZ(ZAMIOCULCAS)PLANT  <br>
+                    $199.00</p>
+            </div>
+            <div>
+            <div id="child26"></div>
+            <p style="color: white;"> ANDENIUM BONSAI <br>
+                $289.00</p>
+            </div>
+            <div>
+            <div id="child27"></div>
+            <p style="color: white;">LUCKY BAMBOO<br>
+                $219.00</p>
+            </div>
+            <div>
+            <div id="child28"></div>
+            <p style="color: white;"> SNAKE PLANT<br>
+                $249.00</p>
+            </div>
+    </div>
+    <br><br><br>
+
+    <p style="color: WHITE;">FRUIT PLANTS</p>
+    <br><br>
+    <div id="parent7">
+            <div>
+            <div id="child29"></div>
+            <p style="color: white;">GUAVA PLANT  <br>
+                    $99.00</p>
+            </div>
+            <div>
+            <div id="child30"></div>
+            <p style="color: white;"> STAR FRUIT PLANT <br>
+                $119.00</p>
+            </div>
+            <div>
+            <div id="child31"></div>
+            <p style="color: white;">PROMEGRANATE PLANT<br>
+                $149.00</p>
+            </div>
+            <div>
+            <div id="child32"></div>
+            <p style="color: white;"> ANJEER(FIG)<br>
+                $99.00</p>
+            </div>
+    </div>
+    <br><br>
+    <div id="parent8">
+            <div>
+            <div id="child33"></div>
+            <p style="color: white;">WATER APPLE  <br>
+                    $99.00</p>
+            </div>
+            <div>
+            <div id="child34"></div>
+            <p style="color: white;"> SAPOTA <br>
+                $149.00</p>
+            </div>
+            <div>
+            <div id="child35"></div>
+            <p style="color: white;">SWEET LEMON<br>
+                $149.00</p>
+            </div>
+            <div>
+            <div id="child36"></div>
+            <p style="color: white;"> BIRYANI LEAF<br>
+                $99.00</p>
+            </div>
+    </div>
+    <br><br><br>
+    <p style="color: white;">POTTING SUPPLIES AND FURTILIZERS</p>
+    <br><br>
+    <div id="parent9">
+            <div>
+            <div id="child37"></div>
+            <p style="color: white;">RED SOIL  <br>
+                    $99.00</p>
+            </div>
+            <div>
+            <div id="child38"></div>
+            <p style="color: white;"> COCOPEAT <br>
+                $99.00</p>
+            </div>
+            <div>
+            <div id="child39"></div>
+            <p style="color: white;">DAP<br>
+                $49.00</p>
+            </div>
+            <div>
+            <div id="child40"></div>
+            <p style="color: white;"> UREA<br>
+                $39.00</p>
+            </div>
+    </div>
+    <br><br><br>
+    <button id="view" style="color: white;">VIEW ALL</button>
+    <footer id="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-box">
+            <h3>About Us</h3>
+            <p>We provide the best quality plants and nursery products for your home and garden.</p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Contact</h3>
+            <a href="#">Name: Srinivasa Rao</a>
+            <a href="#">Phone: 9704895533</a>
+            <a href="#">Location: Guntur Inner Ring Road</a>
+        </div>
+
+        <div class="footer-box">
+            <h3>Customer</h3>
+            <a href="#">My Account</a>
+            <a href="#">Orders</a>
+            <a href="#">Help</a>
+            <a href="#">Happy Customers</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Nandhanavanam Nursery | All Rights Reserved</p>
+    </div>
+
+</footer>
+<a href="https://wa.me/919704895533?text=Hello%20I%20want%20to%20buy%20plants." target="_blank" id="whatsapp">
+    <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" width="55">
+</a>
+    
+</body>
+</html>
